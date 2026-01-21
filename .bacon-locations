@@ -1,0 +1,76 @@
+warning|:|src/database.rs|:|15|:|15|:|1|:|16|:|this import is redundant|:|none
+help|:|src/database.rs|:|15|:|16|:|1|:|1|:|remove it entirely|:|
+warning|:|src/main.rs|:|9|:|9|:|1|:|24|:|this import is redundant|:|none
+help|:|src/main.rs|:|9|:|10|:|1|:|1|:|remove it entirely|:|
+warning|:|src/database.rs|:|15|:|15|:|1|:|16|:|this import is redundant|:|none
+help|:|src/database.rs|:|15|:|16|:|1|:|1|:|remove it entirely|:|
+warning|:|src/main.rs|:|9|:|9|:|1|:|24|:|this import is redundant|:|none
+help|:|src/main.rs|:|9|:|10|:|1|:|1|:|remove it entirely|:|
+warning|:|src/database.rs|:|29|:|29|:|1|:|14|:|methods `load_from_json`, `save_to_disk`, and `load_from_rkyv` are never used|:|none
+warning|:|src/database.rs|:|40|:|40|:|12|:|26|:|methods `load_from_json`, `save_to_disk`, and `load_from_rkyv` are never used|:|none
+warning|:|src/database.rs|:|76|:|76|:|12|:|24|:|methods `load_from_json`, `save_to_disk`, and `load_from_rkyv` are never used|:|none
+warning|:|src/database.rs|:|83|:|83|:|12|:|26|:|methods `load_from_json`, `save_to_disk`, and `load_from_rkyv` are never used|:|none
+warning|:|src/models.rs|:|112|:|112|:|10|:|18|:|variants `DatabaseError` and `InternalError` are never constructed|:|none
+warning|:|src/models.rs|:|114|:|114|:|5|:|18|:|variants `DatabaseError` and `InternalError` are never constructed|:|none
+warning|:|src/models.rs|:|129|:|129|:|5|:|18|:|variants `DatabaseError` and `InternalError` are never constructed|:|none
+warning|:|src/database.rs|:|29|:|29|:|1|:|14|:|methods `load_from_json`, `save_to_disk`, and `load_from_rkyv` are never used|:|none
+warning|:|src/database.rs|:|40|:|40|:|12|:|26|:|methods `load_from_json`, `save_to_disk`, and `load_from_rkyv` are never used|:|none
+warning|:|src/database.rs|:|76|:|76|:|12|:|24|:|methods `load_from_json`, `save_to_disk`, and `load_from_rkyv` are never used|:|none
+warning|:|src/database.rs|:|83|:|83|:|12|:|26|:|methods `load_from_json`, `save_to_disk`, and `load_from_rkyv` are never used|:|none
+warning|:|src/models.rs|:|112|:|112|:|10|:|18|:|variants `DatabaseError` and `InternalError` are never constructed|:|none
+warning|:|src/models.rs|:|114|:|114|:|5|:|18|:|variants `DatabaseError` and `InternalError` are never constructed|:|none
+warning|:|src/models.rs|:|129|:|129|:|5|:|18|:|variants `DatabaseError` and `InternalError` are never constructed|:|none
+warning|:|src/database.rs|:|120|:|120|:|9|:|72|:|enclosing `Some` and `?` operator are unneeded|:|none
+help|:|src/database.rs|:|120|:|120|:|9|:|14|:|remove the enclosing `Some` and `?` operator|:|
+help|:|src/database.rs|:|120|:|120|:|70|:|72|:|remove the enclosing `Some` and `?` operator|:|
+warning|:|src/database.rs|:|162|:|166|:|9|:|10|:|this `if` statement can be collapsed|:|none
+help|:|src/database.rs|:|162|:|162|:|51|:|53|:|collapse nested if block|:|
+help|:|src/database.rs|:|165|:|166|:|14|:|10|:|collapse nested if block|:|
+help|:|src/database.rs|:|163|:|163|:|13|:|15|:|collapse nested if block|:|&&
+warning|:|src/database.rs|:|169|:|173|:|9|:|10|:|this `if` statement can be collapsed|:|none
+help|:|src/database.rs|:|169|:|169|:|49|:|51|:|collapse nested if block|:|
+help|:|src/database.rs|:|172|:|173|:|14|:|10|:|collapse nested if block|:|
+help|:|src/database.rs|:|170|:|170|:|13|:|15|:|collapse nested if block|:|&&
+warning|:|src/database.rs|:|175|:|179|:|9|:|10|:|this `if` statement can be collapsed|:|none
+help|:|src/database.rs|:|175|:|175|:|49|:|51|:|collapse nested if block|:|
+help|:|src/database.rs|:|178|:|179|:|14|:|10|:|collapse nested if block|:|
+help|:|src/database.rs|:|176|:|176|:|13|:|15|:|collapse nested if block|:|&&
+warning|:|src/database.rs|:|182|:|186|:|9|:|10|:|this `if` statement can be collapsed|:|none
+help|:|src/database.rs|:|182|:|182|:|47|:|49|:|collapse nested if block|:|
+help|:|src/database.rs|:|185|:|186|:|14|:|10|:|collapse nested if block|:|
+help|:|src/database.rs|:|183|:|183|:|13|:|15|:|collapse nested if block|:|&&
+warning|:|src/database.rs|:|189|:|193|:|9|:|10|:|this `if` statement can be collapsed|:|none
+help|:|src/database.rs|:|189|:|189|:|43|:|45|:|collapse nested if block|:|
+help|:|src/database.rs|:|192|:|193|:|14|:|10|:|collapse nested if block|:|
+help|:|src/database.rs|:|190|:|190|:|13|:|15|:|collapse nested if block|:|&&
+warning|:|src/database.rs|:|120|:|120|:|9|:|72|:|enclosing `Some` and `?` operator are unneeded|:|none
+help|:|src/database.rs|:|120|:|120|:|9|:|14|:|remove the enclosing `Some` and `?` operator|:|
+help|:|src/database.rs|:|120|:|120|:|70|:|72|:|remove the enclosing `Some` and `?` operator|:|
+warning|:|src/database.rs|:|162|:|166|:|9|:|10|:|this `if` statement can be collapsed|:|none
+help|:|src/database.rs|:|162|:|162|:|51|:|53|:|collapse nested if block|:|
+help|:|src/database.rs|:|165|:|166|:|14|:|10|:|collapse nested if block|:|
+help|:|src/database.rs|:|163|:|163|:|13|:|15|:|collapse nested if block|:|&&
+warning|:|src/database.rs|:|169|:|173|:|9|:|10|:|this `if` statement can be collapsed|:|none
+help|:|src/database.rs|:|169|:|169|:|49|:|51|:|collapse nested if block|:|
+help|:|src/database.rs|:|172|:|173|:|14|:|10|:|collapse nested if block|:|
+help|:|src/database.rs|:|170|:|170|:|13|:|15|:|collapse nested if block|:|&&
+warning|:|src/database.rs|:|175|:|179|:|9|:|10|:|this `if` statement can be collapsed|:|none
+help|:|src/database.rs|:|175|:|175|:|49|:|51|:|collapse nested if block|:|
+help|:|src/database.rs|:|178|:|179|:|14|:|10|:|collapse nested if block|:|
+help|:|src/database.rs|:|176|:|176|:|13|:|15|:|collapse nested if block|:|&&
+warning|:|src/database.rs|:|182|:|186|:|9|:|10|:|this `if` statement can be collapsed|:|none
+help|:|src/database.rs|:|182|:|182|:|47|:|49|:|collapse nested if block|:|
+help|:|src/database.rs|:|185|:|186|:|14|:|10|:|collapse nested if block|:|
+help|:|src/database.rs|:|183|:|183|:|13|:|15|:|collapse nested if block|:|&&
+warning|:|src/database.rs|:|189|:|193|:|9|:|10|:|this `if` statement can be collapsed|:|none
+help|:|src/database.rs|:|189|:|189|:|43|:|45|:|collapse nested if block|:|
+help|:|src/database.rs|:|192|:|193|:|14|:|10|:|collapse nested if block|:|
+help|:|src/database.rs|:|190|:|190|:|13|:|15|:|collapse nested if block|:|&&
+warning|:|src/database.rs|:|220|:|220|:|26|:|92|:|useless use of `vec!`|:|none
+help|:|src/database.rs|:|220|:|220|:|26|:|92|:|you can use an array directly|:|["Electronics", "Clothing", "Books", "Home", "Sports", "Toys"]
+warning|:|src/database.rs|:|221|:|221|:|25|:|89|:|useless use of `vec!`|:|none
+help|:|src/database.rs|:|221|:|221|:|25|:|89|:|you can use an array directly|:|["new", "sale", "popular", "featured", "limited", "premium"]
+warning|:|src/database.rs|:|220|:|220|:|26|:|92|:|useless use of `vec!`|:|none
+help|:|src/database.rs|:|220|:|220|:|26|:|92|:|you can use an array directly|:|["Electronics", "Clothing", "Books", "Home", "Sports", "Toys"]
+warning|:|src/database.rs|:|221|:|221|:|25|:|89|:|useless use of `vec!`|:|none
+help|:|src/database.rs|:|221|:|221|:|25|:|89|:|you can use an array directly|:|["new", "sale", "popular", "featured", "limited", "premium"]

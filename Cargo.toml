@@ -1,0 +1,29 @@
+[package]
+name = "low_latency_api"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+axum = "0.8.8"
+tokio = { version = "1.0", features = ["full"] }
+tower = "0.4"
+tower-http = { version = "0.5", features = ["compression-full", "trace"] }
+rkyv = { version = "0.7", features = ["validation"] }
+serde = { version = "1.0", features = ["derive"] }
+serde_json = "1.0"
+thiserror = "1.0"
+tracing = "0.1"
+tracing-subscriber = "0.3"
+futures = "0.3"
+rand = "0.8"
+# Remove uuid and chrono dependencies since we're using String instead
+# uuid = { version = "1.0", features = ["v4", "serde"] }
+# chrono = { version = "0.4", features = ["serde"] }
+bytes = "1.0"
+http = "1.0"
+hyper = "1.0"
+parking_lot = "0.12"
+
+[dev-dependencies]
+criterion = "0.5"
+reqwest = { version = "0.11", features = ["json"] }
